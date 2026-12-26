@@ -12,9 +12,8 @@
 #     shield: reviung41
 #
 
-board: [ "nice_nano_v2","mikoto"]
-shield: [ "corne_left", "corne_right","charybdis_left","charybdis_right","sofle-plus_left","sofle-plus_right"]
-
-include:
-  - board: corne-v4_left
-  - board: corne-v4_right
+# Only building the Sofle Plus. The corne / charybdis / corne-v4 targets
+# from the upstream config were removed so a failure on a keyboard we don't
+# own can't turn the whole run red. To restore them, see git history.
+board: [ "nice_nano_v2", "mikoto" ]
+shield: [ "sofle-plus_left", "sofle-plus_right" ]
